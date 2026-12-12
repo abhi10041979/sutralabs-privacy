@@ -12,7 +12,7 @@
 </head>
 <body>
 <h1>Sutralabs Privacy Policy</h1>
-<p>Last updated: 1 December 2026</p>
+<p>Last updated: 12 December 2026</p>
 
 <h2>1. Who we are</h2>
 <p>Sutralabs (the "App") is provided by Cleanos Ventures LLP, India ("we", "us"), operated by Abhishek Bhattacharya and Purnima Bhattacharya, who are the data fiduciaries for the information described here. Contact: abhi1004@gmail.com.</p>
@@ -37,6 +37,15 @@
 
 <h2>5. How we use information</h2>
 <p>To set up and route calls, activate and protect licences, deliver call alerts, verify identity and enforce our Non-Disclosure Agreement, and keep the service secure. We do not use your information for advertising or sell it.</p>
+
+<h2>5A. Device integrity attestation (version 2.0 onwards)</h2>
+<p>To confirm that the app on your phone is the genuine, unmodified Sutralabs app running on a genuine device, version 2.0 and later perform a device integrity check when you activate your licence or register with our relay server.</p>
+<ul>
+  <li><strong>What is involved:</strong> a device-specific integrity key created by your phone (Apple App Attest on iPhone), which is not your name, phone number, Apple ID or advertising ID; an attestation, which is a statement signed by Apple that the key belongs to a genuine Apple device running the genuine Sutralabs app; your device model and operating-system version; and a one-way fingerprint (hash) of your licence code, which ties the check to your licence.</li>
+  <li><strong>Who receives it:</strong> Apple's App Attest service (your phone contacts it to create the attestation, so Apple learns that this app on this device requested one) and our relay server (which receives the attestation, checks Apple's signature, and records the result and the integrity key against your licence). It is not passed to anyone else. On Android, where available, an equivalent check uses Google's Play Integrity service in the same way.</li>
+  <li><strong>Why:</strong> to detect modified, tampered or emulated copies of the app, which protects the privacy and security of your calls and your licence. It is not used for tracking, profiling or advertising, and is never sold or shared with advertisers or data brokers.</li>
+  <li><strong>If your device does not support the check:</strong> the app still works and your licence is marked "unverified" for our security team.</li>
+</ul>
 
 <h2>6. Sharing</h2>
 <p>We do not sell, rent or share personal information with advertisers, analytics firms or data brokers. Apple and Google process call-alert notifications for us as described above. We may disclose information if required by Indian law enforcement or a court order, or to enforce our legal rights.</p>
